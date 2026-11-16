@@ -230,17 +230,17 @@ def main():
 def main_parallelize():
     base_seed = 0
     #GAMMA = np.linspace(0.001, .85, 25)  # NOTE: IF USING SPLA, DONT USE GAMMA TOO CLOSE TO 0
-    GAMMA = np.linspace(0.01, 2, 65)  # NOTE: IF USING SPLA, DONT USE GAMMA TOO CLOSE TO 0
+    GAMMA = np.linspace(0.01, 0.5, 50)  # NOTE: IF USING SPLA, DONT USE GAMMA TOO CLOSE TO 0
     #GAMMA = np.linspace(2, 4, 30)  # NOTE: IF USING SPLA, DONT USE GAMMA TOO CLOSE TO 0
     #GAMMA = [0]
     #J= -1.07
-    J = -1.07/1 #-1.07
+    J = -1.07#-0.1 #-1.07/1 #-1.07
     μ = 1.3/1
     #μ = 0.05 
     #Ωd = 4
     Ωd = 4
     ω = np.pi/0.8
-    L = [2, 3, 4, 5]
+    L = [3, 4, 5, 6]
     Nb = 10
     Nd = 10
     debye_omega = 4.0

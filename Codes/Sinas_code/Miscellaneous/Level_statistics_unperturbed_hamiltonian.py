@@ -399,16 +399,16 @@ def main():
 def main_parallelize():
     base_seed = 0
     #GAMMA = np.linspace(0.001, .85, 25)  # NOTE: IF USING SPLA, DONT USE GAMMA TOO CLOSE TO 0
-    GAMMA = [1.05]
-    J= 0
+    GAMMA = [0.5]
+    J= -1.07
     #J = -0.5
-    μ = 0.5
+    μ = 1.3
     #μ = 1
     Ωd = 4
     #Ωd = 0
     #ω = np.pi / 0.8
     ω = np.pi/0.8
-    L = [2, 3, 4, 5]
+    L = [4, 5, 6, 7]
     Nb = 10
     Nd = 10
     debye_omega = 4.0
@@ -417,7 +417,7 @@ def main_parallelize():
     alpha = 1
     #All_H = []
     #fig, axes = plt.subplots(2, 2, figsize=(8, 8))
-    power_scaling = 1
+    power_scaling = 0
     plt.figure()
     for idx, l in enumerate(L):
         #kl_values = []
@@ -489,9 +489,9 @@ def main_parallelize_average():
     base_seed = 0
     #GAMMA = np.linspace(0.001, .85, 25)  # NOTE: IF USING SPLA, DONT USE GAMMA TOO CLOSE TO 0
     GAMMA = np.linspace(0.001, .85, 25)
-    J= -0.5
+    J= -1.07
     #J = -0.5
-    μ = 0.6
+    μ = 1.3
     #μ = 1
     Ωd = 4
     #Ωd = 0
@@ -556,4 +556,6 @@ def main_parallelize_average():
 
 
 
-main_parallelize_average()
+#main_parallelize_average()
+
+main_parallelize()
